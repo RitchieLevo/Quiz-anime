@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="quiz-card">
+        <span class="eyebrow">アニメ・クイズ</span>
+        <h1>Anime Quiz</h1>
+        <h2 class="question">¿Quién es el protagonista de Demon Slayer?</h2>
+
+        <label class="answer-field" for="respuesta">
+            <span>Tu respuesta</span>
+            <input type="text" id="respuesta" placeholder="Escribe tu respuesta aquí" autocomplete="off">
+        </label>
+
+        <button 
+        type="button" onclick="verificarRespuesta()">Verificar respuesta</button>
+
+        <h2 id="resultado" aria-live="polite">Aquí aparecerá el resultado</h2>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>                
